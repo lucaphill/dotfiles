@@ -21,19 +21,19 @@ layout {
     shadow {
         on
         softness 10
-        spread 3
+        spread 2
         offset x=0 y=0
         color "#000000" // black
         inactive-color "#00000000" // NULL
     }
     focus-ring {
         // off
-   	    width 2.5
+   	    width 2
         // active-color "#47483a"
     }
     border {
         // on
-        width 2.5
+        width 1.5
     }
     tab-indicator {
         gaps-between-tabs 4

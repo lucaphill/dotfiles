@@ -24,6 +24,7 @@ binds {
     Mod+Shift+W                         hotkey-overlay-title="Change the wallpaper"            { spawn-sh "noctalia msg wallpaper-random eDP-1"; }
     Mod+Ctrl+Return                     hotkey-overlay-title="Open control center"             { spawn-sh "noctalia msg panel-toggle control-center"; }
     Mod+S                               hotkey-overlay-title="Open control center"             { spawn-sh "noctalia msg panel-toggle control-center"; }
+    Mod+Ctrl+B                          hotkey-overlay-title="Open niri bar"                   { spawn-sh "noctalia msg bar-toggle niri"; }
     Mod+Shift+B                         hotkey-overlay-title="Open Lyrics selector"            { spawn-sh "noctalia msg panel-toggle h465855hgg/lyrics:selector"; }
     XF86WebCam                          hotkey-overlay-title="Toggle lyrics bar"               { spawn-sh "noctalia msg bar-toggle lyrics"; } // firt download the lyrics plugin
     Mod+B                               hotkey-overlay-title="Toggle lyrics bar"               { spawn-sh "noctalia msg bar-toggle lyrics"; } // firt download the lyrics plugin

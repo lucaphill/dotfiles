@@ -130,7 +130,7 @@ enable_file_preview_border = false
 #-- Sidebar Width
 # If you don't want to display the sidebar, you can input 0 directly.
 # Values recommended to be in 5–20.
-sidebar_width = 20
+sidebar_width = 16
 
 #-- Sidebar Section Order
 # Order of sidebar sections (valid values: "home", "pinned", "disks")
