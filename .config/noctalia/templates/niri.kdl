@@ -1,10 +1,14 @@
 layout {
     border {
         active-color "{{ colors.primary.default.hex }}"
-        inactive-color "{{ colors.primary.default.hex }}8e"
+        inactive-color "{{ colors.primary.default.hex }}99"
     }
     focus-ring {
         active-color "{{ colors.primary.default.hex }}"
-        inactive-color "{{ colors.primary.default.hex }}8e"
+        inactive-color "{{ colors.primary.default.hex }}b3"
+    }
+    tab-indicator {
+        active-color "{{ colors.primary.default.hex }}"
+        inactive-color "{{ colors.surface_container_lowest.default.hex }}"
     }
 }
