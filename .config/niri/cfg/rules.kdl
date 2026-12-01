@@ -45,6 +45,14 @@ window-rule {
     default-window-height { fixed 270; }
 }
 
+// -- zen --
+window-rule {
+    match app-id="zen" title="^Little Zen$"
+    open-floating true
+    default-column-width { fixed 700; }
+    default-window-height { fixed 700; }
+}
+
 // -- gnome calculator --
 window-rule {
     match app-id="org.gnome.Calculator" title="^Calculadora$"

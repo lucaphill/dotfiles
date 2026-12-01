@@ -27,8 +27,8 @@ layout {
         inactive-color "#00000000" // NULL
     }
     focus-ring {
-        off
-   	    width 2
+        // off
+   	    width 1
         // active-color "#47483a"
     }
     border {
@@ -37,7 +37,7 @@ layout {
     }
     tab-indicator {
         width 4
-        gap 2
+        gap 3
         gaps-between-tabs 4
         corner-radius 2
     }

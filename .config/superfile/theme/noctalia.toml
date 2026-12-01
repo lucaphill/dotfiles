@@ -17,32 +17,32 @@ code_syntax_highlight = "catppuccin"
 ###############################################################################
 
 #-- Full Screen
-full_screen_fg = "#fbdcd4"
-full_screen_bg = "#1f0f0b"
+full_screen_fg = "#e4e3da"
+full_screen_bg = "#13140f"
 
 #-- Gradient (two-color)
-gradient_color = ["#ffb5a0", "#ebc24e"]
-directory_icon_color = "#ffb5a0"
+gradient_color = ["#becf86", "#97d5ae"]
+directory_icon_color = "#becf86"
 
 #-- File Panel
-file_panel_fg = "#fbdcd4"
-file_panel_bg = "#1f0f0b"
-file_panel_border = "#ac897f"
-file_panel_border_active = "#ffb5a0"
-file_panel_top_directory_icon = "#ffb5a0"
-file_panel_top_path = "#ffb5a0"
+file_panel_fg = "#e4e3da"
+file_panel_bg = "#13140f"
+file_panel_border = "#909283"
+file_panel_border_active = "#becf86"
+file_panel_top_directory_icon = "#becf86"
+file_panel_top_path = "#becf86"
 # Selection distinguishes the foreground only, keeping the surface uniform
 # with the regular row. Mirrors the upstream catppuccin-mocha theme, where
 # `file_panel_item_selected_fg` differs from `file_panel_fg` while sharing
 # the same background — a subtler highlight than changing the row surface.
-file_panel_item_selected_fg = "#ffb5a0"
-file_panel_item_selected_bg = "#1f0f0b"
+file_panel_item_selected_fg = "#becf86"
+file_panel_item_selected_bg = "#13140f"
 
 #-- Footer
-footer_fg = "#e5beb3"
-footer_bg = "#1f0f0b"
-footer_border = "#ac897f"
-footer_border_active = "#ffb5a0"
+footer_fg = "#c7c8b7"
+footer_bg = "#13140f"
+footer_border = "#909283"
+footer_border_active = "#becf86"
 
 #-- Sidebar
 # Same background as file_panel and footer (uniform panel surface). Visual
@@ -51,31 +51,31 @@ footer_border_active = "#ffb5a0"
 # foreground while keeping the surface uniform with the rest of the row,
 # mirroring the file-panel selection style and the upstream catppuccin-mocha
 # convention (distinguish fg only).
-sidebar_fg = "#fbdcd4"
-sidebar_bg = "#1f0f0b"
-sidebar_title = "#ffb5a0"
-sidebar_border = "#ac897f"
-sidebar_border_active = "#ebc24e"
-sidebar_item_selected_fg = "#ffb5a0"
-sidebar_item_selected_bg = "#1f0f0b"
-sidebar_divider = "#5c4038"
+sidebar_fg = "#e4e3da"
+sidebar_bg = "#13140f"
+sidebar_title = "#becf86"
+sidebar_border = "#909283"
+sidebar_border_active = "#97d5ae"
+sidebar_item_selected_fg = "#becf86"
+sidebar_item_selected_bg = "#13140f"
+sidebar_divider = "#46483c"
 
 #-- Modals
-modal_fg = "#fbdcd4"
-modal_bg = "#1f0f0b"
-modal_border_active = "#ffb5a0"
+modal_fg = "#e4e3da"
+modal_bg = "#13140f"
+modal_border_active = "#becf86"
 modal_cancel_fg = "#ffdad6"
 modal_cancel_bg = "#93000a"
-modal_confirm_fg = "#601500"
-modal_confirm_bg = "#ffb5a0"
+modal_confirm_fg = "#293500"
+modal_confirm_bg = "#becf86"
 
 #-- Help Menu
-help_menu_hotkey = "#ebc24e"
-help_menu_title = "#ffb5a0"
+help_menu_hotkey = "#97d5ae"
+help_menu_title = "#becf86"
 
 #-- Special
-cursor = "#ffb5a0"
-correct = "#ebc24e"
+cursor = "#becf86"
+correct = "#97d5ae"
 error = "#ffb4ab"
-hint = "#ffb5a0"
+hint = "#c4caa7"
 cancel = "#93000a"
