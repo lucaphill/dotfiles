@@ -1,5 +1,10 @@
 source /usr/share/cachyos-fish-config/cachyos-config.fish
 set -g shell_start (date +%s)
+
+function fish_greeting
+    pokefetch
+end
+
 function clear_on_small --on-signal WINCH
     if test (math (date +%s) - $shell_start) -le 3
         if test (tput lines) -le 25

@@ -41,13 +41,12 @@
 sudo pacman -S stow
 # fastfetch - baixe o pokemon colorscripts pelo yay ou pelo repositório deles
 yay -S pokemon-colorscripts-git
+# Cargo (para instalar pokeget)
+curl https://sh.rustup.rs -sSf | sh
 # terminal - isso é completamente opicional, mas no meu caso estou usando o ghostty
 sudo pacman -S ghostty
 # Super File - para usar ele, além de baixar ele vamos precisar de uns extras para rodar as coisas, em ordem: visualizador de pdf e pacotes dele e visualizador basico de imagens
 sudo pacman -S superfile zathura zathura-pdf-mupd imv 
-# Para o euporie (jupyter notebook no terminal)
-sudo pacman -S uv # para gerenciar instalações python
-uv tool install euporie
 ```
 
 ## Instalação

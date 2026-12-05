@@ -34,7 +34,6 @@ window-rule {
 window-rule {
     match app-id="org.gnome.Nautilus"
     default-column-width { fixed 683; }
-    default-window-height { fixed 700; }
 }
 
 // -- zen --
