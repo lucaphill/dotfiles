@@ -7,7 +7,7 @@ function pokefetch
     set -l extra_padding_w 0
 
     # Espaço reservado para o sprite
-    set -l width 51
+    set -l width 40
 
     set -l fetcher_height ($fetcher | count)
 
