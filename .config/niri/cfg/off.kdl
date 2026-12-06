@@ -1,0 +1,13 @@
+animations{
+	off
+}
+window-rule{
+	background-effect{
+		blur false
+	}
+}
+layout {
+	shadow{
+		off
+	}
+}

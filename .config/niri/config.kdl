@@ -9,4 +9,6 @@ include "./cfg/transparency.kdl"
 
 include "noctalia.kdl"
 include "./cfg/layout.kdl"
+
+// include "cfg/off.kdl"
 include "/home/luca/.config/niri/border.kdl"
