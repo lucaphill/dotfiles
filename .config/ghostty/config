@@ -7,7 +7,7 @@ title = "Ghostty@CachyOS"
 window-padding-x = 0
 window-padding-y = 0
 window-padding-balance = true
-background-opacity = 0.7
+# background-opacity = 0.7
 
 # Cursor
 cursor-style = underline
@@ -33,4 +33,5 @@ confirm-close-surface = false
 app-notifications = no-config-reload
 
 
+# theme = noctalia
 theme = noctalia

@@ -59,8 +59,6 @@
 
 # User Interface
 # --------------
-"ui.background" = "none"
-
 "ui.cursor" = { fg = "onSecondary", bg = "secondary" }
 "ui.cursor.match" = { fg = "onTertiary", bg = "tertiary", modifiers = ["bold"] }
 "ui.cursor.primary" = { fg = "onPrimary", bg = "primary" }
@@ -123,39 +121,39 @@ plus = "#a6e3a1"
 delta = "#89b4fa"
 
 # Template colors
-primary = "#ffb5a0"
-surfaceTint = "#ffb5a0"
-onPrimary = "#601500"
-primaryContainer = "#ff5723"
-onPrimaryContainer = "#340700"
+primary = "#7ad6cc"
+surfaceTint = "#7ad6cc"
+onPrimary = "#003733"
+primaryContainer = "#3f9f96"
+onPrimaryContainer = "#002f2b"
 
-secondary = "#ffb5a0"
-onSecondary = "#601500"
-secondaryContainer = "#86280b"
-onSecondaryContainer = "#ffa085"
+secondary = "#aacdc8"
+onSecondary = "#143632"
+secondaryContainer = "#2e4f4b"
+onSecondaryContainer = "#9dbfba"
 
-tertiary = "#ebc24e"
-onTertiary = "#3d2e00"
-tertiaryContainer = "#cda735"
-onTertiaryContainer = "#503d00"
+tertiary = "#d9b9fe"
+onTertiary = "#3d235d"
+tertiaryContainer = "#a184c5"
+onTertiaryContainer = "#351b55"
 
 error = "#ffb4ab"
 onError = "#690005"
 errorContainer = "#93000a"
 onErrorContainer = "#ffdad6"
 
-background = "#1f0f0b"
-onBackground = "#fbdcd4"
-surface = "#1f0f0b"
-onSurface = "#fbdcd4"
-surfaceVariant = "#5c4038"
-onSurfaceVariant = "#e5beb3"
+background = "#101414"
+onBackground = "#dfe3e2"
+surface = "#101414"
+onSurface = "#dfe3e2"
+surfaceVariant = "#3e4947"
+onSurfaceVariant = "#bdc9c6"
 
-outline = "#ac897f"
-outlineVariant = "#5c4038"
+outline = "#879391"
+outlineVariant = "#3e4947"
 
-surfaceContainerLowest = "#190a07"
-surfaceContainerLow = "#281713"
-surfaceContainer = "#2c1b17"
-surfaceContainerHigh = "#382621"
-surfaceContainerHighest = "#44302b"
+surfaceContainerLowest = "#0a0f0e"
+surfaceContainerLow = "#181c1c"
+surfaceContainer = "#1c2020"
+surfaceContainerHigh = "#262b2a"
+surfaceContainerHighest = "#313635"
