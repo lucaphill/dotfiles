@@ -1,0 +1,36 @@
+# animation.kdl portado para o Umbriel.
+# Curva spring:<damping>,<stiffness>. Damping abaixo de 1 passa do ponto (quica), 1 chega sem quicar.
+
+[animation]
+enabled = true
+
+[animation.workspaces]
+style = "slide"
+curve = "spring:0.75,1600"       # workspace-switch (quicar aqui fica bom)
+
+[animation.windows_in]
+style = "popin"
+curve = "spring:0.6,1000"        # window-open (quicar aqui tambem)
+
+[animation.windows_out]
+style = "popin"
+curve = "spring:1,1400"          # window-close (o shader fall_and_rotate NAO foi portado)
+
+# ── Mover e redimensionar ──
+# No niri o resize tinha damping 0.45, mas no Umbriel a janela e ESTICADA enquanto o tamanho anima,
+# entao uma mola que quica estica o conteudo alem do tamanho final e parece quebrado.
+# Mover e redimensionar tambem usam a MESMA curva, senao a janela sobrepoe as vizinhas na reflow.
+[animation.windows_move]
+curve = "spring:1,800"
+
+[animation.windows_resize]
+curve = "spring:1,800"
+
+# Alternativa: sem animar o tamanho (a janela ainda desliza para a posicao nova).
+# [animation.windows_resize]
+# enabled = false
+
+[animation.overview]
+curve = "spring:0.6,900"         # overview-open-close
+
+# Sem equivalente achado: horizontal-view-movement, recent-windows-close, screenshot-ui-open, slowdown

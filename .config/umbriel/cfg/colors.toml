@@ -1,0 +1,11 @@
+# Fallback de cores (border.kdl, que no niri vencia o noctalia.kdl).
+# So inclua este arquivo se o Noctalia NAO estiver gerando ~/.config/umbriel/noctalia.toml,
+# ou se quiser fixar as cores. O arquivo que inclui vence os incluidos, mas a ordem entre
+# [include] e [include.optional] eu nao confirmei, entao teste.
+
+[colors.border]
+focused = "#becf86FF"
+unfocused = "#becf8699"
+
+[colors]
+insert_hint = "#becf8680"        # niri: insert-hint color

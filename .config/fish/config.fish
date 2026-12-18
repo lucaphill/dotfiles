@@ -24,11 +24,11 @@ set -gx EDITOR helix
 set -gx VISUAL helix
 set -gx ENTRY_COUNTRY BR
 
-if status is-login
-    if test -z "$WAYLAND_DISPLAY"; and test (tty) = /dev/tty1
-        exec dbus-run-session niri
-    end
-end
+# if status is-login
+#     if test -z "$WAYLAND_DISPLAY"; and test (tty) = /dev/tty1
+#         exec dbus-run-session niri
+#     end
+# end
 
 if status is-interactive; and not set -q SSH_AUTH_SOCK
     eval (ssh-agent -c) >/dev/null

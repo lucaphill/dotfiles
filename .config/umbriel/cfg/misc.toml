@@ -1,0 +1,29 @@
+# misc.kdl
+
+[appearance]
+prefer_no_csd = true             # niri: prefer-no-csd
+
+[appearance.blur]
+enabled = true
+passes = 3
+radius = 5                       # niri: offset 2; as escalas diferem, ajuste ao gosto
+noise = 0.07
+saturation = 1.0
+brightness = 1.0                 # padrao do Umbriel e 0.9; 1.0 para nao escurecer como no niri
+contrast = 1.0
+
+[input.cursor]
+theme = "macOS"
+size = 28
+
+[general]
+show_cheatsheet = false          # niri: hotkey-overlay skip-at-startup
+focus_on_activate = true         # perto do honor-xdg-activation-with-invalid-serial (acoes de notificacao do Noctalia)
+
+[environment]
+ELECTRON_OZONE_PLATFORM_HINT = "auto"
+QT_QPA_PLATFORM = "wayland"
+QT_QPA_PLATFORMTHEME = "gtk3"
+QT_WAYLAND_DISABLE_WINDOWDECORATION = "1"
+GTK_IM_MODULE = "simple"
+# XDG_CURRENT_DESKTOP e XDG_SESSION_TYPE: o Umbriel define sozinho e nao deixa sobrescrever

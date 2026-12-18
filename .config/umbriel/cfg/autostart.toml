@@ -1,0 +1,7 @@
+# autostart.kdl
+
+[general]
+autostart = [
+    "noctalia",
+    "sh -c 'until noctalia msg bar-show niri 2>/dev/null; do sleep 0.05; done; noctalia msg bar-hide lyrics'",
+]

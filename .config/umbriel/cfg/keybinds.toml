@@ -1,0 +1,198 @@
+# keybinds.kdl portado para o Umbriel.
+# Chaves com "+" precisam de aspas em TOML. Mod = Super (sessao nativa).
+
+[keybinds]
+
+# ───── Remover atalhos PADRAO do Umbriel (DESATIVADO) ─────
+# A acao "unbind" so existe em versoes mais novas do Umbriel. Na sua, o `validate` avisa
+# "unknown action 'unbind'". Descomente estas linhas apos atualizar o Umbriel (veja `umbriel --version`).
+# O Umbriel ja vem com atalhos embutidos; os que voce redefine abaixo sao sobrescritos,
+# mas estes ficariam ativos e atrapalhando. "unbind" remove o atalho herdado.
+# "Mod"            = "unbind"   # Super sozinho abrindo o launcher
+# "Mod+F1"         = "unbind"   # ciclar foco
+# "Mod+Period"     = "unbind"   # consume right
+# "Mod+Shift+1"    = "unbind"   # mover janela p/ workspace e seguir (voce usa Mod+Ctrl+N)
+# "Mod+Shift+2"    = "unbind"
+# "Mod+Shift+3"    = "unbind"
+# "Mod+Shift+4"    = "unbind"
+# "Mod+Shift+5"    = "unbind"
+# "Mod+Shift+6"    = "unbind"
+# "Mod+Shift+7"    = "unbind"
+# "Mod+Shift+8"    = "unbind"
+# "Mod+Shift+9"    = "unbind"
+# Se ainda sobrar algum atalho que nao e seu, abra a lista com:  umbriel msg cheatsheet-open
+# e adicione a linha  "ATALHO" = "unbind"  aqui.
+
+# ───── Ajuda ─────
+"Mod+Shift+Escape" = "cheatsheet-toggle"                 # show-hotkey-overlay
+
+# ───── Aplicativos ─────
+"Mod+Return"       = { action = "spawn foot", repeat = false }
+"Mod+Shift+Return" = { action = "spawn sh $HOME/.config/umbriel/term-split.sh", repeat = false }
+"Mod+I"            = { action = "spawn zen", repeat = false }
+# No niri era `spawn "helix"` (nao abre sem terminal, e no Void o binario e `hx`):
+"Mod+Shift+E"      = { action = "spawn foot -e hx", repeat = false }
+
+# ───── Paineis do Noctalia ─────
+"Mod+Space"        = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+Comma"        = { action = "spawn noctalia msg settings-toggle", repeat = false }
+"Mod+N"            = { action = "spawn noctalia msg panel-toggle control-center notifications", repeat = false }
+"Mod+V"            = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
+"Mod+Ctrl+W"       = { action = "spawn noctalia msg panel-toggle ashur-d/wallpaper-widget:hub", repeat = false }
+"Mod+Shift+W"      = { action = "spawn noctalia msg wallpaper-random eDP-1", repeat = false }
+"Mod+Ctrl+Return"  = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
+"Mod+S"            = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
+"Mod+Ctrl+B"       = { action = "spawn noctalia msg bar-toggle niri", repeat = false }
+"Mod+Shift+B"      = { action = "spawn noctalia msg panel-toggle h465855hgg/lyrics:selector", repeat = false }
+"XF86WebCam"       = { action = "spawn noctalia msg bar-toggle lyrics", repeat = false }   # precisa do plugin lyrics
+"Mod+B"            = { action = "spawn noctalia msg bar-toggle lyrics", repeat = false }   # precisa do plugin lyrics
+"Mod+Shift+S"      = { action = "spawn noctalia msg desktop-widgets-toggle", repeat = false }
+
+# ───── Sessao ─────
+# "Mod+Alt+L"      = "spawn noctalia msg session lock"
+"Mod+Shift+Q"      = { action = "spawn noctalia msg panel-toggle session", repeat = false }
+
+# ───── Utilitarios ─────
+# Confira os nomes dos campos com:  umbriel focused-window --json | jq
+"Mod+P"            = { action = "spawn wl-mirror \"$(umbriel focused-window --json | jq -r .output)\"", repeat = false }
+"Alt+Tab"          = { action = "overview-toggle", repeat = false }
+"Alt+Shift+Tab"    = "spawn noctalia msg window-switcher"
+# Mod+Shift+C (pick-color) e especifico do niri. Use um seletor externo (ex.: hyprpicker) se quiser.
+# "Mod+Shift+C"    = "spawn sh -c 'hyprpicker -a'"
+"Mod+D"            = { action = "spawn fish -c define", repeat = false }
+"Mod+O"            = { action = "spawn fish -c cpu-cycle", repeat = false }
+"Mod+E"            = { action = "spawn foot -e spf", repeat = false }
+
+# ───── Midia e brilho ─────
+"XF86AudioRaiseVolume"  = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume"  = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute"         = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioMicMute"      = { action = "spawn noctalia msg mic-mute", allow_when_locked = true, repeat = false }
+"XF86AudioNext"         = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86AudioPrev"         = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86AudioPlay"         = { action = "spawn noctalia msg media play-pause", allow_when_locked = true, repeat = false }
+"XF86AudioPause"        = { action = "spawn noctalia msg media play-pause", allow_when_locked = true, repeat = false }
+"XF86MonBrightnessUp"   = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+
+# ───── Janelas: fechar e foco ─────
+"Mod+Q"     = { action = "window-close", repeat = false }
+
+"Mod+Left"  = "window-focus-left"
+"Mod+H"     = "window-focus-left"
+"Mod+Right" = "window-focus-right"
+"Mod+L"     = "window-focus-right"
+"Mod+Up"    = "window-focus-up"
+"Mod+K"     = "window-focus-up"
+"Mod+Down"  = "window-focus-down"
+"Mod+J"     = "window-focus-down"
+
+# ───── Mover colunas e janelas ─────
+"Mod+Shift+Left"  = "column-move-left"
+"Mod+Shift+H"     = "column-move-left"
+"Mod+Shift+Right" = "column-move-right"
+"Mod+Shift+L"     = "column-move-right"
+"Mod+Shift+Up"    = "window-move-up"
+"Mod+Shift+K"     = "window-move-up"
+"Mod+Shift+Down"  = "window-move-down"
+"Mod+Shift+J"     = "window-move-down"
+
+# Mod+TouchpadScroll*: o Umbriel nao tem esse tipo de atalho (so Wheel* e gestos do touchpad), nao portado.
+
+"Mod+Home"      = "column-focus-first"
+"Mod+End"       = "column-focus-last"
+"Mod+Ctrl+Home" = "column-move-to-first"
+"Mod+Ctrl+End"  = "column-move-to-last"
+
+# ───── Monitores ─────
+"Mod+Ctrl+Left"  = "output-focus-left"
+"Mod+Ctrl+Right" = "output-focus-right"
+"Mod+Ctrl+Up"    = "output-focus-up"
+"Mod+Ctrl+Down"  = "output-focus-down"
+
+"Mod+Shift+Ctrl+Left"  = "column-move-to-output-left"
+"Mod+Shift+Ctrl+Right" = "column-move-to-output-right"
+"Mod+Shift+Ctrl+Up"    = "column-move-to-output-up"
+"Mod+Shift+Ctrl+Down"  = "column-move-to-output-down"
+
+# ───── Colunas: juntar e separar ─────
+"Mod+BracketLeft"  = "window-consume-or-expel-left"
+"Mod+BracketRight" = "window-consume-or-expel-right"
+"Mod+Ctrl+H"       = "window-consume-or-expel-left"
+"Mod+Ctrl+L"       = "window-consume-or-expel-right"
+
+# ───── Tamanhos ─────
+"Mod+R"       = "workspace-set-layout toggle stacking scrolling dwindle master"                 # switch-preset-layout
+"Mod+Shift+F" = "window-set-primary-extent 0.5"        # set-window-width 50%
+"Mod+Shift+R" = "window-cycle-secondary-extent"        # switch-preset-window-height
+# Mod+Ctrl+R (reset-window-height) e Mod+Ctrl+C (center-visible-columns): sem equivalente direto achado.
+
+"Mod+C"           = "column-center"
+"Mod+Minus"       = "window-modify-primary-extent -0.1"
+"Mod+Equal"       = "window-modify-primary-extent +0.1"
+"Mod+Shift+Minus" = "window-modify-secondary-extent -0.1"
+"Mod+Shift+Equal" = "window-modify-secondary-extent +0.1"
+
+# ───── Workspaces: roda do mouse ─────
+"Mod+WheelDown"      = { action = "workspace-next", cooldown_ms = 150 }
+"Mod+WheelUp"        = { action = "workspace-previous", cooldown_ms = 150 }
+"Mod+Ctrl+WheelDown" = { action = "column-move-to-workspace-next", cooldown_ms = 150 }
+"Mod+Ctrl+WheelUp"   = { action = "column-move-to-workspace-previous", cooldown_ms = 150 }
+
+"Mod+WheelRight"      = "window-focus-right"
+"Mod+WheelLeft"       = "window-focus-left"
+"Mod+Ctrl+WheelRight" = "column-move-right"
+"Mod+Ctrl+WheelLeft"  = "column-move-left"
+
+"Mod+Shift+WheelDown"      = "window-focus-right"
+"Mod+Shift+WheelUp"        = "window-focus-left"
+"Mod+Ctrl+Shift+WheelDown" = "column-move-right"
+"Mod+Ctrl+Shift+WheelUp"   = "column-move-left"
+
+# ───── Workspaces: teclado ─────
+"Mod+Ctrl+J"       = "workspace-next"
+"Mod+Ctrl+K"       = "workspace-previous"
+"Mod+Ctrl+Shift+J" = "column-move-to-workspace-next"
+"Mod+Ctrl+Shift+K" = "column-move-to-workspace-previous"
+"Mod+Tab"          = "workspace-focus-last"
+
+"Mod+1"      = "workspace-switch --index 1"
+"Mod+2"      = "workspace-switch --index 2"
+"Mod+3"      = "workspace-switch --index 3"
+"Mod+4"      = "workspace-switch --index 4"
+"Mod+5"      = "workspace-switch --index 5"
+"Mod+6"      = "workspace-switch --index 6"
+"Mod+7"      = "workspace-switch --index 7"
+"Mod+8"      = "workspace-switch --index 8"
+"Mod+9"      = "workspace-switch --index 9"
+
+"Mod+Ctrl+1" = "column-move-to-workspace --index 1"
+"Mod+Ctrl+2" = "column-move-to-workspace --index 2"
+"Mod+Ctrl+3" = "column-move-to-workspace --index 3"
+"Mod+Ctrl+4" = "column-move-to-workspace --index 4"
+"Mod+Ctrl+5" = "column-move-to-workspace --index 5"
+"Mod+Ctrl+6" = "column-move-to-workspace --index 6"
+"Mod+Ctrl+7" = "column-move-to-workspace --index 7"
+"Mod+Ctrl+8" = "column-move-to-workspace --index 8"
+"Mod+Ctrl+9" = "column-move-to-workspace --index 9"
+
+# ───── Modos ─────
+"Mod+T"       = "window-toggle-floating"
+"Mod+F"       = "window-toggle-maximize"               # maximize-column
+"Mod+Shift+T" = "window-focus-switch-floating"
+"Mod+Ctrl+F"  = "window-toggle-fullscreen"
+"Mod+W"       = "column-toggle-tabbed"
+"Mod+M"       = "window-toggle-maximize-to-edges"
+
+# ───── Capturas de tela ─────
+"Print" = { action = "spawn noctalia msg screenshot-region", repeat = false }
+# O Umbriel nao tem screenshot-screen / screenshot-window embutidos. Veja `noctalia msg --help`
+# para comandos de captura de tela cheia/janela, ou use grim:
+# "Ctrl+Shift+2" = "spawn sh -c 'grim ~/Pictures/Screenshots/$(date +%F_%T).png'"
+
+# ───── Escape de emergencia (app bloqueando atalhos) ─────
+"Mod+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+
+# ───── Sair / energia ─────
+"Ctrl+Alt+Delete" = "session-quit"                     # pede confirmacao
+"Mod+Shift+P"     = "dpms-off"                         # desliga as telas; qualquer input acorda

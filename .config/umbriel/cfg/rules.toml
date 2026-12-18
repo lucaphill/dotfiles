@@ -1,0 +1,148 @@
+# rules.kdl + transparency.kdl portados para o Umbriel.
+# Regras posteriores vencem as anteriores quando definem a mesma chave.
+# Regex em TOML: use aspas simples (literal) para nao precisar duplicar as barras.
+
+# ============================================================
+# Todas as janelas
+# ============================================================
+[[window_rule]]
+blur = true                       # niri: background-effect blur + xray (xray ~ blur otimizado, que e o padrao)
+
+# ============================================================
+# Por aplicativo
+# ============================================================
+
+# -- steam --
+# niri: match app-id steam + exclude title ^[Ss]team$. O Umbriel nao tem "exclude",
+# entao liga o float para tudo e desliga para a janela principal. Atencao: chaves default_*
+# valem so na abertura e o titulo pode chegar depois, entao teste com o Steam.
+[[window_rule]]
+match.app_id = '^steam$'
+default_floating = true
+
+[[window_rule]]
+match.app_id = '^steam$'
+match.title = '^[Ss]team$'
+default_floating = false
+
+[[window_rule]]
+match.app_id = '^steam$'
+match.title = '^notificationtoasts_\d+_desktop$'
+default_floating = true
+default_position = { x = 10, y = 10, anchor = "bottom_right" }
+default_focused = false
+
+# -- nautilus --
+[[window_rule]]
+match.app_id = '^org\.gnome\.Nautilus$'
+default_scrolling_extent_px = 683
+opacity = 0.85
+blur = true
+blur_popups = true
+blur_client_requests = false      # apps GTK4 pedem blur vazio; assim a regra manda
+block_capture = true              # niri bloqueava so screencast; aqui tambem some de screenshots
+
+[[window_rule]]
+match.app_id = '^foot$'
+blur = true
+blur_ignore_alpha = 0.01
+blur_client_requests = true
+
+# -- zen --
+[[window_rule]]
+match.app_id = '^zen$'
+match.title = '^Picture-in-Picture$'
+default_floating = true
+default_floating_size_px = { width = 480, height = 270 }
+
+[[window_rule]]
+match.app_id = '^zen$'
+match.title = '^Little Zen$'
+default_floating = true
+default_floating_size_px = { width = 700, height = 700 }
+
+# -- gnome calculator --
+[[window_rule]]
+match.app_id = '^org\.gnome\.Calculator$'
+match.title = '^Calculadora$'
+default_floating = true
+default_floating_size_px = { width = 360, height = 616 }
+
+# -- vesktop e blender --
+[[window_rule]]
+match.app_id = ['^vesktop$', '^blender$']
+default_maximize = true           # niri: open-maximized
+
+# -- terminal dividido (term-split.sh) --
+[[window_rule]]
+match.app_id = '^dev\.termsplit\.'
+default_focused = false
+
+# ============================================================
+# Transparencia
+# ============================================================
+[[window_rule]]
+match.app_id = '^org\.xfce\.mousepad$'
+opacity = 0.9
+blur = true
+
+[[window_rule]]
+match.app_id = '^dev\.zed\.Zed$'
+opacity = 0.99
+
+[[window_rule]]
+match.app_id = '^md\.obsidian\.Obsidian$'
+opacity = 0.95
+
+# -- configuracoes do Noctalia --
+[[window_rule]]
+match.app_id = '^dev\.noctalia\.Noctalia$'
+touchpad_scroll_factor = 2.0      # niri: scroll-factor 2 (aqui so afeta touchpad, nao a roda)
+
+# draw-border-with-background: sem equivalente no Umbriel.
+
+# ============================================================
+# Captura de tela / screencast
+# ============================================================
+[[window_rule]]
+match.is_cast_target = true
+border_color_focused = "#E3000BFF"
+border_color_unfocused = "#E3000BFF"
+# niri tambem trocava focus-ring e tab-indicator; nao portado.
+
+[[window_rule]]
+match.app_id = '^proton-pass$'
+block_capture = true
+
+[[window_rule]]
+match.app_id = '^zen$'
+match.title = '^([Mm]eet|[Ww]hats[Aa]pp|[Gg]mail)'   # sem (?i): o motor de regex nao aceita flags inline
+block_capture = true              # niri: so screencast; aqui tambem screenshots
+
+# A regra do niri para "docs.google.com/spreadsheets" tinha um regex quebrado
+# (`^($docs.google.com/spreadsheets$)` nunca casa), entao nao foi portada.
+# Se quiser, o padrao correto seria algo como:
+# [[window_rule]]
+# match.app_id = '^zen$'
+# match.title = '(?i)google sheets|planilhas google'
+# block_capture = true
+
+# ============================================================
+# Noctalia (layer-shell)
+# ============================================================
+# Blur de layers vem desligado no Umbriel. Paineis/dock/notificacoes/OSD usam blur ao vivo
+# (equivale ao xray false do niri). A barra so cobre o wallpaper, entao fica no otimizado.
+[[layer_rule]]
+match.namespace = '^noctalia-bar-'
+blur = true
+
+[[layer_rule]]
+match.namespace = '^noctalia-(notification|dock|panel|attached-panel|osd)$'
+blur = true
+blur_optimized = false
+
+[[layer_rule]]
+match.namespace = '^noctalia-notification$'
+block_capture = true
+
+# niri: layer-rule do wallpaper com place-within-backdrop; sem equivalente achado.

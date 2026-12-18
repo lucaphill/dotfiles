@@ -1,0 +1,10 @@
+# off.kdl: animacoes, blur e sombras desligados (modo economia)
+
+[animation]
+enabled = false
+
+[appearance.blur]
+enabled = false
+
+[appearance.shadow]
+enabled = false

@@ -1,5 +1,6 @@
 // ────────────── Startup Applications ──────────────
 // https://github.com/YaLTeR/niri/wiki/Configuration:-Miscellaneous#spawn-sh-at-startup
+spawn-sh-at-startup "sh -c 'sleep 1; pgrep -x pipewire >/dev/null || pipewire >/tmp/pipewire.log 2>&1 & sleep 1; pgrep -x wireplumber >/dev/null || wireplumber >/tmp/wireplumber.log 2>&1 & sleep 1; pgrep -f pipewire-pulse >/dev/null || pipewire -c pipewire-pulse.conf >/tmp/pipewire-pulse.log 2>&1 &'"
 
 spawn-at-startup "noctalia"
 spawn-sh-at-startup "until noctalia msg bar-show niri 2>/dev/null; do sleep 0.05; done; noctalia msg bar-hide lyrics"

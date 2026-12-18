@@ -1,0 +1,16 @@
+# input.kdl
+
+[input.keyboard]
+layout = "br"
+variant = "abnt2"
+options = "caps:swapescape"
+numlock_toggle = true            # niri: numlock
+
+[input.touchpad]
+tap = true
+natural_scroll = true
+disable_while_typing = true      # niri: dwt
+
+[input.focus]
+follows_mouse = "sloppy"         # niri: focus-follows-mouse
+# niri: workspace-auto-back-and-forth (nao achei equivalente no Umbriel)

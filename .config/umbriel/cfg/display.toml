@@ -1,0 +1,6 @@
+# display.kdl
+# Rode `umbriel outputs` para ver os modos disponiveis.
+
+[output.eDP-1]
+# mode = "1366x768@60"           # niri: 1366x768@60.003 (descomente e ajuste se precisar fixar)
+scale = 1.0

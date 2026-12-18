@@ -1,0 +1,22 @@
+# Umbriel: porte do niri (config.kdl + cfg/*.kdl)
+# Instalar em ~/.config/umbriel/config.toml (os arquivos de cfg/ ficam em ~/.config/umbriel/cfg/)
+
+[include]
+files = [
+    "cfg/animation.toml",
+    "cfg/autostart.toml",
+    "cfg/keybinds.toml",
+    "cfg/input.toml",
+    "cfg/display.toml",
+    "cfg/rules.toml",
+    "cfg/misc.toml",
+    "cfg/layout.toml",
+    # "cfg/colors.toml",   # fallback de cores (veja o arquivo); equivale ao border.kdl
+    # "cfg/off.toml",      # equivale ao off.kdl (animacoes, blur e sombras desligados)
+]
+
+# Cores geradas pelo Noctalia (equivale ao noctalia.kdl). Ignorado se nao existir.
+[include.optional]
+files = [
+  "noctalia.toml",
+]

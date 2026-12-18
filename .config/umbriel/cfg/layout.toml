@@ -1,0 +1,28 @@
+# layout.kdl
+
+[layout]
+mode = "scrolling"
+gap = 10
+extent_presets = [0.4, 0.6]      # niri: preset-column-widths 0.6 / 0.4
+
+[layout.scrolling]
+default_extent_fraction = 0.5    # padrao do niri
+center_focused = "never"
+center_underfull_strip = true    # niri: always-center-single-column
+
+[appearance]
+border_width = 2
+corner_radius = 10               # niri: geometry-corner-radius 10 (rules.kdl)
+
+[appearance.shadow]
+enabled = true
+softness = 8
+offset_x = 0
+offset_y = 0
+# niri: spread 1 e inactive-color transparente nao tem equivalente
+
+[colors]
+shadow = "#000000FF"
+
+# Nao portado: focus-ring, tab-indicator, background-color "transparent"
+# (o Noctalia cuida do wallpaper), clip-to-geometry.
