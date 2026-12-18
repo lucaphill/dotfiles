@@ -541,10 +541,14 @@ enabled = [
     [[plugins.source]]
     kind = "git"
     name = "official"
+    location = "https://github.com/noctalia-dev/official-plugins"
+    enabled = true
 
     [[plugins.source]]
     kind = "git"
     name = "community"
+    location = "https://github.com/noctalia-dev/community-plugins"
+    enabled = true
 
     [[plugins.source]]
     enabled = false
