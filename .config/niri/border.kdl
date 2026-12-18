@@ -1,0 +1,14 @@
+layout {
+    border {
+        active-color "#ffb5a0"
+        inactive-color "#ffb5a099"
+    }
+    focus-ring {
+        active-color "#ffb5a0"
+        inactive-color "#ffb5a0b3"
+    }
+    tab-indicator {
+        active-color "#ffb5a0"
+        inactive-color "#190a07"
+    }
+}
